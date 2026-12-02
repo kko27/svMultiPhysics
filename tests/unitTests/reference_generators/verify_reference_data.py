@@ -183,6 +183,12 @@ def main() -> int:
             "Regazzoni NOT CHECKED -- no in-repository generator; see "
             "active_stress/regazzoni/README.md"
         )
+        # The openCARP references need openCARP's bench, which is not part of
+        # this repository.
+        print(
+            "openCARP TTP_slowNa NOT CHECKED -- the generator needs openCARP "
+            "bench; see ionic_model/opencarp_ttp_slow_na/README.md"
+        )
 
     print(f"summary: {len(PURE_PYTHON_REFERENCES) - failures} PASS, {failures} FAIL")
     return 0 if failures == 0 else 1
